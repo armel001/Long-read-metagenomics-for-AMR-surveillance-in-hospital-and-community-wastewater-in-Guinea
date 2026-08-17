@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "Long-read metagenomics reveals a high burden of antimicrobial resistance, mobile genetic elements and bacterial diversity in hospital and community wastewater from Conakry, Guinea"
+version: 1.0.0
+license: "GPL-3.0"
+type: software
+message: "If you use this code, please cite it as below."
+abstract: "Statistical analysis and figure generation code accompanying the manuscript on long-read metagenomic characterization of the resistome, mobilome, and microbial communities in hospital and community wastewater in Conakry, Guinea. Input matrices are outputs of the MetaSTREAM pipeline (https://github.com/armel001/MetaSTREAM)."
+authors:
+  - given-names: Thibaut Armel Chérif
+    family-names: Gnimadi
+    affiliation: "Centre de Recherche et de Formation en Infectiologie de Guinée (CERFIG), Université Gamal Abdel Nasser de Conakry, Guinea; Laboratoire Génomique, Bioinformatique et Chimie Moléculaire (EA7528), Conservatoire National des Arts et Métiers, HESAM Université, Paris, France"
+    orcid: "https://orcid.org/0000-0001-5129-2873"
+    email: armel.gnimadi@cerfig.org
+  # ── Alpha Kabiné Keita (position 2, CERFIG) — ORCID/email needed
+  - given-names: Alpha Kabiné
+    family-names: Keita
+    affiliation: "Centre de Recherche et de Formation en Infectiologie de Guinée (CERFIG), Université Gamal Abdel Nasser de Conakry, Guinea"
+  - given-names: Yaovi Mahuton Gildas
+    family-names: Hounmanou
+    affiliation: "Department of Veterinary and Animal Sciences, Faculty of Health and Medical Sciences, University of Copenhagen, Frederiksberg, Denmark"
+  - given-names: Kekeli Elodie
+    family-names: Awounon
+    affiliation: "Centre de Recherche et de Formation en Infectiologie de Guinée (CERFIG), Université Gamal Abdel Nasser de Conakry, Guinea"
+  - given-names: Jean-François
+    family-names: Zagury
+    affiliation: "Laboratoire Génomique, Bioinformatique et Chimie Moléculaire (EA7528), Conservatoire National des Arts et Métiers, HESAM Université, Paris, France"
+  - given-names: Abdoulaye
+    family-names: Toure
+    affiliation: "Centre de Recherche et de Formation en Infectiologie de Guinée (CERFIG), Université Gamal Abdel Nasser de Conakry, Guinea"
+  - given-names: Mano Joseph
+    family-names: Mathew
+    affiliation: "EFREI Research Lab, Panthéon Assas University, Villejuif, France"
+    orcid: "https://orcid.org/0000-0002-4930-6903"
+    email: mano.mathew@efrei.fr
+  - given-names: Alpha Kabinet
+    family-names: Keita
+    affiliation: "Centre de Recherche et de Formation en Infectiologie de Guinée (CERFIG), Guinea; Institut de Recherche pour le Développement (IRD), INSERM, TransVIHMI, University of Montpellier, France"
+    orcid: "https://orcid.org/0000-0003-4377-341X"
+    email: alpha-kabinet.keita@cerfig.org
+keywords:
+  - antimicrobial resistance
+  - metagenomics
+  - Oxford Nanopore
+  - wastewater surveillance
+  - resistome
+  - mobilome

@@ -1,0 +1,48 @@
+# ── Data ─────────────────────────────────────────────────────────────────────
+
+data/*
+# !data/.gitkeep
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments — .venv-1 in particular looks like an accidental
+# duplicate of the existing .venv; remove manually once confirmed unused.
+.venv/
+.venv-1/
+venv/
+env/
+
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ── R / RStudio ──────────────────────────────────────────────────────────────
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rout
+P1_manuscript_git.Rproj
+
+# ── Conda / Miniforge ────────────────────────────────────────────────────────
+# The installer shell script should never be committed (large binary,
+# ~100+ MB, and has no version-control value — re-downloadable on demand).
+Miniforge3-*.sh
+
+# ── VS Code ──────────────────────────────────────────────────────────────────
+.vscode/
+
+
+# ── macOS ────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Generated figures (optional — uncomment if you do NOT want to
+figures/
