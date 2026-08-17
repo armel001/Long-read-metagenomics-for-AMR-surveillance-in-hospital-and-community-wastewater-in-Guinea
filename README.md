@@ -10,7 +10,7 @@ This repository contains the downstream analysis performed on the outputs of two
 
 | Pipeline | Role in this study | Repository |
 |---|---|---|
-| **MetaSTREAM** | Quality control, taxonomic profiling (Kraken2/Bracken), resistome (RGI/CARD, assembly- and read-based), mobilome (mobileOG-db), contig-level ARG × MGE co-occurrence | [github.com/armel001/MetaSTREAM](https://github.com/armel001/MetaSTREAM) |
+| **MetaSTREAM** | Quality control, taxonomic profiling (Kraken2/Bracken), resistome (RGI/CARD, assembly- and read-based), mobilome (mobileOG-db)| [github.com/armel001/MetaSTREAM](https://github.com/armel001/MetaSTREAM) |
 | **MagSTREAM** | Metagenome-assembled genome (MAG) reconstruction and quality assessment | [github.com/armel001/MagSTREAM](https://github.com/armel001/MagSTREAM) |
 
 See each pipeline's own README for installation, database setup, and full parameter documentation. Parameters specific to this study are recorded in `config/config.yaml` of each pipeline at the tagged version cited in the manuscript.
